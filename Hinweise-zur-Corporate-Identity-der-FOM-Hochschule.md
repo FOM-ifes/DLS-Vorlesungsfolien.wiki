@@ -1,4 +1,4 @@
-# Im Folgenden ein Auszug der wichtigsten Richtlinien für das Corporate-Wording:
+**Im Folgenden ein Auszug der wichtigsten Richtlinien für das Corporate-Wording:**
 
 ## Institute
 
