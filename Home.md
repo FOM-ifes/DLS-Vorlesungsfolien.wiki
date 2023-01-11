@@ -1,14 +1,15 @@
 # Willkommen im DLS-Vorlesungsfolien Wiki!
 
-#### Hier finden sich
+**Hier finden sich**
 
 * _Beschreibungen_, 
 * _Infos_, 
 * _Tipps_ 
 
-zur **Erstellung** und **Personalisierung** der Vorlesungsunterlagen für das Digitale Live-Studium.
+zur **_Erstellung_** und **_Personalisierung_** der Vorlesungsunterlagen für das Digitale Live-Studium.
 
-#### Ausserdem 
+**Ausserdem**
+
 * _Antworten_ auf oft gestellte Fragen & 
 * _Hilfestellungen_ zu möglichen Problemen.
 
