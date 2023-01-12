@@ -26,3 +26,10 @@ Hier die Einträge für Wochentag, Datum und Inhalt entsprechend abändern und g
 
 ***
 **Wichtig:**  Die horizontalen Trennlinien zwischen den Spalten müssen in der Rmd-Datei zur korrekten Darstellung in den Folien untereinander stehen!
+***
+
+Die Änderungen speichern und mit der Erstellung der Unterlagen fortfahren, wie unter 
+
+* **Eine Vorlesung, drei Skripte** 
+
+beschrieben.
