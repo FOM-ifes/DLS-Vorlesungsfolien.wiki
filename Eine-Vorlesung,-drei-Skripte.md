@@ -56,8 +56,8 @@ Options:
                 Lösungsskript nicht erstellen
 ```
 
-### .bat-Datei ausführen
-Wenn Sie nun z.B. die drei Skriptversionen für WMQD für das Sommersemester 2023 und den Studienort Essen erstellen wollen, können Sie dies über folgenden Befehl in der Kommandozeile anfordern:
+## .bat-Datei ausführen
+Wenn Sie nun z. B. die drei Skriptversionen für WMQD für das Sommersemester 2023 und den Studienort Essen erstellen wollen, können Sie dies über folgenden Befehl in der Kommandozeile anfordern:
 
 **Prüfungsleistungen korrekt?** 
 
