@@ -74,16 +74,18 @@ Dann zunächst noch in der `makerender.R` Datei Zeile 27 `ShowPrivate` auf `TRUE
 Dann noch in der `makerender.R` Datei in Zeile 34 `showVorlesungsplan` auf `TRUE` setzen und die Datei`Vorlesungstermine/xxx-default.Rmd` anpassen. 
 <br> _Siehe Wiki-Eintrag: **Erstellen eines Vorlesungszeitplans**_
 
-**Dann:**
-```
-> makerender.bat -s "SoSe 2023" -o "Essen" WissMethoden-QuantitativeDatenanalyse
-```
-
-oder analog:
-
-```
-> makerender.bat --semester="SoSe 2023" -studienort="Essen" WissMethoden-QuantitativeDatenanalyse
-```
+> **Dann:**
+> ```
+> > makerender.bat -s "SoSe 2023" -o "Essen" WissMethoden-QuantitativeDatenanalyse
+> ```
+>
+> oder analog:
+>
+> ```
+> > makerender.bat --semester="SoSe 2023" -studienort="Essen" WissMethoden-QuantitativeDatenanalyse
+> ```
+>
+> Es werden standardmäßig alle drei Skriptfassungen erstellt. Mit den Parametern `--nostudi` und `--nolsg` kann jeweils die Studi- oder Lösungsversion ausgeschlossen werden. 
 
 ***
 **Hinweis**: Genauso kann die `.sh`-Datei verwendet werden. Hier muss in der sh-Datei nichts weiter geändert werden. Die Angabe der Optionen erfolgt genauso wie bei der `.bat`-Datei.
