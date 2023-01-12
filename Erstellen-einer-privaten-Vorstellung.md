@@ -39,7 +39,7 @@ Diese Informationen werden über die Datei `Inhalte/private/private-Vorstellung.
 ```
 
 Die Änderungen speichern und mit der Erstellung der Unterlagen fortfahren, wie unter 
-* **Erstellen eines einzelnen Skriptes** bzw. 
+
 * **Eine Vorlesung, drei Skripte** 
 
 beschrieben.
