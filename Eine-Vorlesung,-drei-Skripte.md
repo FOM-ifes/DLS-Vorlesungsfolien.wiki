@@ -11,8 +11,6 @@ Die Vorlesungsskripte gibt es in den Versionen
 
 Die Skriptfassungen für das Digitale Live-Studium werden über die `makerender.bat` oder `makerender.sh` Datei erstellt. 
 
-Diese rufen die Datei `makerender.R` mit den angegebenen Parametern auf und führen diese aus. 
-
 ## Verwendung der .bat oder .sh Datei
 Beim erstmaligen Verwenden der .bat-Datei oder ggf. nach einem Update von R:
 * Öffnen Sie die .bat Datei und passen Sie in Zeile 8 den Pfad und die R-Version so an, dass er auf Ihre lokal installierte R Installation verweist: 
